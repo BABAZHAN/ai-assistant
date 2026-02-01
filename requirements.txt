@@ -1,0 +1,6 @@
+vosk==0.3.45
+sounddevice==0.4.6
+keyboard==0.13.5
+edge-tts==6.1.13
+pygame==2.5.2
+requests==2.32.5
