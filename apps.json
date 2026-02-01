@@ -1,0 +1,27 @@
+{
+  "programs": {
+    "дискорд": {
+      "path": "C:/Users/Acer/AppData/Local/Discord/Update.exe",
+      "args": ["--processStart", "Discord.exe"],
+      "aliases": ["диск", "дис", "дескорд", "деск"]
+    },
+    "браузер": {
+      "path": "C:/Users/Acer/AppData/Local/Yandex/YandexBrowser/Application/browser.exe",
+      "aliases": ["яндекс", "интернет", "сайт", "гугл"]
+    },
+    "телеграм": {
+      "type": "uri",
+      "uri": "telegram://",
+      "aliases": ["телега", "телеграмм", "tg", "тг", "мессенджер"]
+    },
+    "ватсап": {
+      "type": "uri",
+      "uri": "whatsapp://",
+      "aliases": ["whatsapp", "ватс", "вацап"]
+    },
+    "стим": {
+      "path": "C:/Program Files (x86)/Steam/steam.exe",
+      "aliases": ["steam", "игры"]
+    }
+  }
+}
